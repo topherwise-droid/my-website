@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cruise Countdown</title>
+  <meta name="description" content="Countdown to our Royal Caribbean cruise + trip photos." />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- PublicAlbum script -->
+  <script src="https://cdn.jsdelivr.net/npm/publicalbum@latest/embed-ui.min.js" async></script>
+</head>
+
+<body>
+  <header class="container header">
+    <h1>🚢 Royal Caribbean Cruise Countdown</h1>
+    <p class="sub">Countdown ends: <span id="sailDateText"></span></p>
+  </header>
+
+  <main class="container">
+
+    <!-- Countdown -->
+    <section class="card">
+      <h2>Time Remaining</h2>
+
+      <div class="countdown" aria-live="polite">
+        <div class="timebox">
+          <div id="days" class="num">—</div>
+          <div class="lbl">Days</div>
+        </div>
+        <div class="timebox">
+          <div id="hours" class="num">—</div>
+          <div class="lbl">Hours</div>
+        </div>
+        <div class="timebox">
+          <div id="mins" class="num">—</div>
+          <div class="lbl">Minutes</div>
+        </div>
+        <div class="timebox">
+          <div id="secs" class="num">—</div>
+          <div class="lbl">Seconds</div>
+        </div>
+      </div>
+
+      <p id="status" class="status"></p>
+    </section>
+
+    <!-- Photos: AUTOPLAY SLIDESHOW (Carousel widget) -->
+    <section class="card">
+      <h2>Trip Photo Slideshow</h2>
+      <p class="sub">
+        Caribbean Winter Cruise · Dec 10–13, 2025
+        (<a class="link" href="https://photos.app.goo.gl/K2EAFrux4xXf5NCc9" target="_blank" rel="noopener noreferrer">
+          open album ↗
+        </a>)
+      </p>
+
+      <div class="photos">
+        <!-- Carousel widget supports autoplay + autorepeat -->
+        <div class="pa-carousel-widget"
+          style="width:100%; height:480px; display:none;"
+          data-link="https://photos.app.goo.gl/K2EAFrux4xXf5NCc9"
+          data-title="Caribbean Winter Cruise · Dec 10–13, 2025 📸"
+          data-delay="4"
+          data-autorepeat="true"
+          data-show-link-button="true">
+
+          <img data-src="https://lh3.googleusercontent.com/pw/AP1GczPvaBBKs6-1n7P39PdPTMGQ3npgNJy2z2ekyubaKhBfqpO_FAzHilxRs6Qt0ro18z8GeUpLMII-TRXFaNW5eenxMTRnljpcMArH2ag7-odu47SjtRLo=w1920-h1080" />
+          <img data-src="https://lh3.googleusercontent.com/pw/AP1GczOzeJGUK53NnGMEpz3ZJ_TQz39G4JbDTJLrjCmzYBg4U4QXZe3GF8TqPq9vGhjdvZBD-zKCk7tHhfI5rTw3VFN6kda_NVm92kYQZJhEO4AdAwgamJf4=w1920-h1080" />
+          <img data-src="https://lh3.googleusercontent.com/pw/AP1GczNVmvxtoCKbwtWePLre9OQwJ3zCCoSBqH-d8qQJ79YE0QhOZrMAr7COd-UgQsaO45KWRPll0ByrPsbBKXRwuxQK1mpXHZMI7higB_MOVSy3KLvXihDh=w1920-h1080" />
+          <img data-src="https://lh3.googleusercontent.com/pw/AP1GczMNLROhPxHwfZ_hiOE2rxUJsXoG-0E02uk8lkcVy1-r2fH7mfU0crqAstn_3SEf_whkhl0Ige9pbUTDIEBnoX5hYHUs4KIuwh3oe-Vks-m_x-UAREH=w1920-h1080" />
+          <img data-src="https://lh3.googleusercontent.com/pw/AP1GczM4_36LzI4Q7Z3NVjRVD5ZC07JEhYZeyceJkgGECjPKGxwWwRhsQqzVi3vNin3vTKBD49tTTsoRwWBoiZvPs65K4z_OxDmpXvdYGlwsL-DVs-tVJTMS=w1920-h1080" />
+          <img data-src="https://lh3.googleusercontent.com/pw/AP1GczPKaRpIhL-YVUKSKAKeklnmvN3awOW_DL8IIvfa92hpqj9D3zpEp66QjYtUW1MBgErIVw6Rb0fPWPBvt2Wux6n71t_TfE-9HEkZmAolDlsfN3Qsu9jK=w1920-h1080" />
+          <img data-src="https://lh3.googleusercontent.com/pw/AP1GczMdpoyHQocDTjMQpvj_SWAVrSQM5YEm2JIbuPHW2LJbFFPaMkBXy_3WqRtfxx7dKm1FLteUWnatT8gb3v3cgkozVsS6QwYA1fAaXROvU6LMu-CN2FR-=w1920-h1080" />
+          <img data-src="https://lh3.googleusercontent.com/pw/AP1GczPhA8o-OB-d2OMD26rSzwsNSjT92LGrd0qCjENJUazOzhvZjJrI7N4jjHXXhXxXaTkSlufmb2yNOFel1EDMhvdpKOJl9S6Bx3VUIZKZP0oaWzawSsMG=w1920-h1080" />
+          <img data-src="https://lh3.googleusercontent.com/pw/AP1GczNVDwTO4xCZ98UP3ZMDXgQy91A1G98Je3chO7S4VJINOep_dB1CFjKNj1nRxCqrl1bm050liAHjxkdBD_9i6QLFxgw1a265wfK6gPLH-a0NoA9CsgKt=w1920-h1080" />
+          <img data-src="https://lh3.googleusercontent.com/pw/AP1GczPdsChyNCxkcslDl-tsaxOWM50-zNen2W9Q6bJMr6phEWCOubvDOWUcsekf6TtR6ARx7MeEVuQKNE4qrhtfha60Ewh5MoLFAElaykN5o6ejPTv5Qpa6=w1920-h1080" />
+          <img data-src="https://lh3.googleusercontent.com/pw/AP1GczOCWbPGDMIAluOvmkz9PoasWjOYgtgapI4w3ZJMbg71BLYnE2V_BpdmDmA3z_RdU59hAvj-_q28b1VA7a0wmfQW71SxutvU-x7pSBPgyGPXcsV1gXmE=w1920-h1080" />
+          <img data-src="https://lh3.googleusercontent.com/pw/AP1GczNmtXymofGRWif23lfoA4nxnZSPMXwOzvrn0LyCvyLVyegf0E0tf-Mfy8xbqAFN73IaDjYMN543WSty7b5aQQWQeX1_dFDZP5Pt15_n6nnNQ2Y62nFU=w1920-h1080" />
+          <img data-src="https://lh3.googleusercontent.com/pw/AP1GczPHbKn0aXmjr1TvAkwlIRlm4dt9QYe4EG6hcxvfaz6znjgMzKJ-xRMyTP1iVupQWNSo8pZYfetbCKi03y3XiBV1a1cNoYbKS_N-vnEt3zKiMscPKpAL=w1920-h1080" />
+          <img data-src="https://lh3.googleusercontent.com/pw/AP1GczNOq5EENjAWX9cPoI8gyhAk7SzZcRg_B1HcJhOJ7EVxXzqw6EbOCRikymcBS5Yv1FigtLbQmIjU9CDaWfqDOYjWrzuwpVfaooQI8e_c2ZUBpNcedeT-=w1920-h1080" />
+          <img data-src="https://lh3.googleusercontent.com/pw/AP1GczMSe-U5x784a1zfiFa35XAzLM2tThAij7q-aaJLm0av4xl16-L0LMe-fbUxwC5VDJfuuFuLuFGYoKab4l7v5gx-RkesUqQ42KO7HeJDUN4ZoGQpRfIp=w1920-h1080" />
+        </div>
+      </div>
+
+      <p class="hint">
+        Slideshow delay is 4 seconds. Change <code>data-delay</code> to 6 for slower, 2 for faster.
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="container footer">
+    <span>© <span id="year"></span> Cruise Countdown</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
